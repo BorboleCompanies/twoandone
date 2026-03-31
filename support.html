@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Support — two & one</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,300;0,6..12,400;0,6..12,500;0,6..12,600;0,6..12,700;1,6..12,400&display=swap');
+
+  :root {
+    --bg: #FAF6EF;
+    --card: #FFFFFF;
+    --accent: #D4956A;
+    --accent-light: rgba(212, 149, 106, 0.08);
+    --accent-border: rgba(212, 149, 106, 0.18);
+    --green: #6B9E7A;
+    --green-light: rgba(107, 158, 122, 0.08);
+    --green-border: rgba(107, 158, 122, 0.18);
+    --red: #C27A6B;
+    --text: #1A1A1A;
+    --text-secondary: #6B6560;
+    --text-muted: #A8A099;
+    --border: rgba(0, 0, 0, 0.06);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Nunito Sans', 'Avenir', 'Avenir Next', -apple-system, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .page {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 60px 24px 80px;
+  }
+
+  /* Header */
+  .brand {
+    text-align: center;
+    margin-bottom: 48px;
+    padding-bottom: 32px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .brand-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 8px;
+    text-decoration: none;
+    color: var(--text);
+  }
+
+  .brand-icon {
+    width: 36px;
+    height: 36px;
+    background: var(--accent);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: 700;
+    font-size: 15px;
+    letter-spacing: -0.5px;
+  }
+
+  .brand-name {
+    font-size: 20px;
+    font-weight: 300;
+    letter-spacing: 0.5px;
+    color: var(--text);
+  }
+
+  .brand-name b {
+    font-weight: 700;
+  }
+
+  .page-title {
+    font-size: 28px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 6px;
+    color: var(--text);
+    letter-spacing: -0.3px;
+  }
+
+  .page-subtitle {
+    text-align: center;
+    font-size: 15px;
+    color: var(--text-muted);
+    max-width: 400px;
+    margin: 0 auto;
+  }
+
+  /* Contact card */
+  .contact-hero {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 36px 32px;
+    text-align: center;
+    margin-bottom: 40px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.03), 0 4px 12px rgba(0,0,0,0.02);
+  }
+
+  .contact-hero .emoji {
+    font-size: 36px;
+    margin-bottom: 12px;
+  }
+
+  .contact-hero h2 {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 8px;
+  }
+
+  .contact-hero p {
+    font-size: 15px;
+    color: var(--text-secondary);
+    margin-bottom: 16px;
+    line-height: 1.7;
+  }
+
+  .contact-hero a.email-btn {
+    display: inline-block;
+    background: var(--accent);
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 15px;
+    padding: 12px 28px;
+    border-radius: 12px;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+    box-shadow: 0 2px 8px rgba(212, 149, 106, 0.25);
+  }
+
+  .contact-hero a.email-btn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 16px rgba(212, 149, 106, 0.3);
+  }
+
+  /* Section headers */
+  .section-label {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    margin-bottom: 16px;
+  }
+
+  /* FAQ cards */
+  .faq-section {
+    margin-bottom: 40px;
+  }
+
+  .faq-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    margin-bottom: 10px;
+    overflow: hidden;
+  }
+
+  .faq-card summary {
+    padding: 18px 22px;
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--text);
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    transition: background 0.15s ease;
+  }
+
+  .faq-card summary:hover {
+    background: var(--accent-light);
+  }
+
+  .faq-card summary::after {
+    content: '+';
+    font-size: 18px;
+    font-weight: 400;
+    color: var(--accent);
+    flex-shrink: 0;
+    margin-left: 16px;
+    transition: transform 0.2s ease;
+  }
+
+  .faq-card[open] summary::after {
+    content: '−';
+  }
+
+  .faq-card summary::-webkit-details-marker {
+    display: none;
+  }
+
+  .faq-answer {
+    padding: 0 22px 18px;
+    font-size: 14px;
+    color: var(--text-secondary);
+    line-height: 1.8;
+  }
+
+  /* Quick help grid */
+  .help-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 40px;
+  }
+
+  .help-item {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 22px 20px;
+    text-align: center;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+
+  .help-item:hover {
+    border-color: var(--accent-border);
+    transform: translateY(-1px);
+  }
+
+  .help-item .icon {
+    font-size: 24px;
+    margin-bottom: 8px;
+  }
+
+  .help-item h3 {
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 4px;
+    color: var(--text);
+  }
+
+  .help-item p {
+    font-size: 12px;
+    color: var(--text-muted);
+    line-height: 1.5;
+  }
+
+  /* Tip box */
+  .tip-box {
+    background: var(--green-light);
+    border: 1px solid var(--green-border);
+    border-radius: 14px;
+    padding: 20px 24px;
+    margin-bottom: 40px;
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+  }
+
+  .tip-box .tip-icon {
+    font-size: 20px;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+
+  .tip-box p {
+    font-size: 14px;
+    color: var(--text-secondary);
+    line-height: 1.7;
+  }
+
+  .tip-box strong {
+    color: var(--text);
+  }
+
+  /* Footer */
+  .footer {
+    text-align: center;
+    margin-top: 48px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border);
+  }
+
+  .footer p {
+    font-size: 12px;
+    color: var(--text-muted);
+    letter-spacing: 0.3px;
+  }
+
+  .footer a {
+    color: var(--accent);
+    text-decoration: none;
+  }
+
+  @media (max-width: 480px) {
+    .page { padding: 40px 20px 60px; }
+    .page-title { font-size: 24px; }
+    .help-grid { grid-template-columns: 1fr; }
+    .contact-hero { padding: 28px 24px; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="brand">
+    <div class="brand-logo"><img src="data:image/png;base64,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" alt="two and one" style="width:80px;height:80px;border-radius:18px;border:1px solid rgba(0,0,0,0.1);"></div>
+    <div class="page-title">support</div>
+    <div class="page-subtitle">we're here to help. most answers are a tap away.</div>
+  </div>
+
+  <!-- Contact -->
+  <div class="contact-hero">
+    <div class="emoji">💬</div>
+    <h2>need to get in touch?</h2>
+    <p>Whether it's a bug, a question, or a suggestion, we'd love to hear from you. We typically respond within 24 hours.</p>
+    <a href="mailto:support@borbole.com" class="email-btn">email us</a>
+  </div>
+
+  <!-- Quick help -->
+  <div class="section-label">quick help</div>
+  <div class="help-grid">
+    <div class="help-item">
+      <div class="icon">🔑</div>
+      <h3>can't sign in?</h3>
+      <p>Try "sign in with email" if Apple sign-in isn't working on your device.</p>
+    </div>
+    <div class="help-item">
+      <div class="icon">👨‍👩‍👧</div>
+      <h3>invite code not working?</h3>
+      <p>Codes expire after 48 hours. Ask the family owner to generate a new one in Settings.</p>
+    </div>
+    <div class="help-item">
+      <div class="icon">🔔</div>
+      <h3>no reminders?</h3>
+      <p>Check Settings > Notifications > Two & One on your phone. Toggle the reminder off and back on.</p>
+    </div>
+    <div class="help-item">
+      <div class="icon">🔒</div>
+      <h3>entry not showing?</h3>
+      <p>Make sure you tapped "save today." If locked, entries are hidden from the family feed.</p>
+    </div>
+  </div>
+
+  <!-- Tip -->
+  <div class="tip-box">
+    <div class="tip-icon">💡</div>
+    <p><strong>Tip:</strong> The in-app FAQ covers everything from family setup to managed profiles. Open the app, go to Settings, and tap "help & faq" for detailed answers.</p>
+  </div>
+
+  <!-- FAQ -->
+  <div class="section-label">common questions</div>
+  <div class="faq-section">
+    <details class="faq-card">
+      <summary>What is Two & One?</summary>
+      <div class="faq-answer">A daily reflection app for families. Each day, you write down two good things and one bad thing. It's a simple practice that helps families stay connected and have real conversations.</div>
+    </details>
+
+    <details class="faq-card">
+      <summary>Is it free?</summary>
+      <div class="faq-answer">The core journaling experience is free for individual use. To unlock family features (inviting members, shared feed, managed profiles), you can upgrade to the Family Plan for $19.99/year.</div>
+    </details>
+
+    <details class="faq-card">
+      <summary>My child can't use Sign in with Apple</summary>
+      <div class="faq-answer">Screen Time and parental controls can block Sign in with Apple on a child's device. Tap "or sign in with email" below the Apple button to create an account with an email and password instead.</div>
+    </details>
+
+    <details class="faq-card">
+      <summary>How do I add my family?</summary>
+      <div class="faq-answer">After upgrading to the Family Plan, go to Settings to find your invite code. Share it with family members via text or email. When they enter the code, you'll see their request on the Family Feed and can approve them.</div>
+    </details>
+
+    <details class="faq-card">
+      <summary>What's the difference between "family view" and "solo view"?</summary>
+      <div class="faq-answer">When approving a member, you choose their access level. Family view members can see the shared family feed and log entries for managed profiles. Solo view members can journal privately but can't see the feed. The family owner can change this anytime in Settings.</div>
+    </details>
+
+    <details class="faq-card">
+      <summary>What's a managed profile?</summary>
+      <div class="faq-answer">A managed profile is for someone who doesn't have their own device, like a young child. A parent creates it with a name and emoji, then logs entries on their behalf by switching profiles on the main screen.</div>
+    </details>
+
+    <details class="faq-card">
+      <summary>Is my data private?</summary>
+      <div class="faq-answer">Yes. Your data is stored securely and only accessible to your family members. We don't sell data, display ads, or share information with third parties. You can lock any entry to keep it visible only to you. Read our full <a href="privacy.html" style="color: var(--accent);">privacy policy</a> for details.</div>
+    </details>
+
+    <details class="faq-card">
+      <summary>Can I delete my account?</summary>
+      <div class="faq-answer">Yes. Go to Settings, scroll to the bottom, and tap "delete account and all data." This permanently removes everything and cannot be undone.</div>
+    </details>
+  </div>
+
+  <!-- Footer -->
+  <div class="footer">
+    <p>&copy; 2026 Borbole Companies &middot; <a href="privacy.html">Privacy Policy</a></p>
+  </div>
+
+</div>
+</body>
+</html>

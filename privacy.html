@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — two & one</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,300;0,6..12,400;0,6..12,500;0,6..12,600;0,6..12,700;1,6..12,400&display=swap');
+
+  :root {
+    --bg: #FAF6EF;
+    --card: #FFFFFF;
+    --accent: #D4956A;
+    --accent-light: rgba(212, 149, 106, 0.08);
+    --accent-border: rgba(212, 149, 106, 0.18);
+    --text: #1A1A1A;
+    --text-secondary: #6B6560;
+    --text-muted: #A8A099;
+    --border: rgba(0, 0, 0, 0.06);
+    --green: #6B9E7A;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Nunito Sans', 'Avenir', 'Avenir Next', -apple-system, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .page {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 60px 24px 80px;
+  }
+
+  /* Header */
+  .brand {
+    text-align: center;
+    margin-bottom: 48px;
+    padding-bottom: 32px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .brand-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 8px;
+    text-decoration: none;
+    color: var(--text);
+  }
+
+  .brand-icon {
+    width: 36px;
+    height: 36px;
+    background: var(--accent);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: 700;
+    font-size: 15px;
+    letter-spacing: -0.5px;
+  }
+
+  .brand-name {
+    font-size: 20px;
+    font-weight: 300;
+    letter-spacing: 0.5px;
+    color: var(--text);
+  }
+
+  .brand-name b {
+    font-weight: 700;
+  }
+
+  .page-title {
+    font-size: 28px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 6px;
+    color: var(--text);
+    letter-spacing: -0.3px;
+  }
+
+  .page-date {
+    text-align: center;
+    font-size: 13px;
+    color: var(--text-muted);
+    letter-spacing: 0.3px;
+  }
+
+  /* Sections */
+  .section {
+    margin-bottom: 36px;
+  }
+
+  .section h2 {
+    font-size: 17px;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 12px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--accent-border);
+    display: inline-block;
+  }
+
+  .section p {
+    font-size: 15px;
+    color: var(--text-secondary);
+    margin-bottom: 12px;
+    line-height: 1.8;
+  }
+
+  .section p:last-child {
+    margin-bottom: 0;
+  }
+
+  .section ul {
+    list-style: none;
+    padding: 0;
+    margin: 12px 0;
+  }
+
+  .section ul li {
+    font-size: 15px;
+    color: var(--text-secondary);
+    padding: 6px 0 6px 20px;
+    position: relative;
+    line-height: 1.7;
+  }
+
+  .section ul li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 14px;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--accent);
+    opacity: 0.5;
+  }
+
+  /* Highlight box */
+  .highlight {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--accent);
+    border-radius: 12px;
+    padding: 20px 24px;
+    margin: 24px 0;
+  }
+
+  .highlight p {
+    font-size: 15px;
+    color: var(--text-secondary);
+    margin: 0;
+  }
+
+  .highlight strong {
+    color: var(--text);
+  }
+
+  /* Contact card */
+  .contact-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 28px 32px;
+    text-align: center;
+    margin-top: 48px;
+  }
+
+  .contact-card p {
+    font-size: 15px;
+    color: var(--text-secondary);
+    margin-bottom: 8px;
+  }
+
+  .contact-card a {
+    color: var(--accent);
+    text-decoration: none;
+    font-weight: 600;
+  }
+
+  .contact-card a:hover {
+    text-decoration: underline;
+  }
+
+  /* Footer */
+  .footer {
+    text-align: center;
+    margin-top: 48px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border);
+  }
+
+  .footer p {
+    font-size: 12px;
+    color: var(--text-muted);
+    letter-spacing: 0.3px;
+  }
+
+  .footer a {
+    color: var(--accent);
+    text-decoration: none;
+  }
+
+  @media (max-width: 480px) {
+    .page { padding: 40px 20px 60px; }
+    .page-title { font-size: 24px; }
+    .section h2 { font-size: 16px; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="brand">
+    <div class="brand-logo"><img src="data:image/png;base64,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" alt="two and one" style="width:80px;height:80px;border-radius:18px;border:1px solid rgba(0,0,0,0.1);"></div>
+    <div class="page-title">privacy policy</div>
+    <div class="page-date">effective march 31, 2026</div>
+  </div>
+
+  <div class="highlight">
+    <p><strong>The short version:</strong> We collect the minimum data needed to make the app work. We don't sell your data, display ads, or share your information with third parties. Your journal entries belong to you.</p>
+  </div>
+
+  <div class="section">
+    <h2>who we are</h2>
+    <p>Two & One is a daily family reflection app built by Borbole Companies ("we," "us," "our"). This policy explains how we handle your information when you use the Two & One iOS app.</p>
+  </div>
+
+  <div class="section">
+    <h2>what we collect</h2>
+    <p>We collect only what's needed to provide the app's features:</p>
+    <ul>
+      <li><strong>Account information:</strong> Your Apple ID identifier (via Sign in with Apple) or email address if you sign in with email. We also store the display name you choose.</li>
+      <li><strong>Journal entries:</strong> The two good things and one bad thing you write each day, along with the date, privacy status, and "want to talk" flag.</li>
+      <li><strong>Family data:</strong> Family group membership, invite codes, managed profile names and emoji avatars, and member roles.</li>
+      <li><strong>App preferences:</strong> Reminder settings, notification preferences.</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>what we don't collect</h2>
+    <ul>
+      <li>We don't track your location</li>
+      <li>We don't collect contacts or phone data</li>
+      <li>We don't use analytics or advertising SDKs</li>
+      <li>We don't sell, rent, or share your data with third parties</li>
+      <li>We don't display ads</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>how data is stored</h2>
+    <p>Your data is stored securely using Google Firebase (Firestore) with industry-standard encryption in transit and at rest. Access to your journal entries is restricted to you and, if you're part of a family, to family members with appropriate roles (as controlled by the app's permission system).</p>
+    <p>Private entries (those you've locked) are stored in the same secure database but are only accessible to you, regardless of family membership.</p>
+  </div>
+
+  <div class="section">
+    <h2>children's privacy</h2>
+    <p>Two & One is designed for family use, including children. We take children's privacy seriously:</p>
+    <ul>
+      <li><strong>Managed profiles</strong> are created by a parent and require only a display name and emoji avatar. No personal information is collected from the child.</li>
+      <li><strong>Child accounts</strong> (solo view) that sign in independently collect only authentication credentials and the information they choose to enter in journal entries.</li>
+      <li>A parent or family owner must approve all join requests before anyone can access the family feed.</li>
+      <li>We do not knowingly collect personal information from children under 13 without parental involvement through the app's managed profile or family approval system.</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>data sharing within families</h2>
+    <p>When you join a family in Two & One, your journal entries are visible to family members with "family view" access. You can lock any individual entry to keep it private. The "want to talk about it" flag is visible to family view members even when an entry is locked. Solo view members can only see their own entries.</p>
+  </div>
+
+  <div class="section">
+    <h2>your choices</h2>
+    <ul>
+      <li><strong>Lock entries:</strong> Mark any day's entry as private so only you can see it.</li>
+      <li><strong>Export data:</strong> Export all your entries from Settings at any time.</li>
+      <li><strong>Delete account:</strong> Permanently delete your account and all associated data from Settings. This action cannot be undone.</li>
+      <li><strong>Leave a family:</strong> Remove yourself from a family group at any time. Your entries remain on your personal account.</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>third-party services</h2>
+    <p>We use the following services to operate the app:</p>
+    <ul>
+      <li><strong>Firebase Authentication:</strong> For secure sign-in (Apple ID and email/password).</li>
+      <li><strong>Firebase Firestore:</strong> For secure data storage and real-time sync.</li>
+      <li><strong>Firebase Cloud Messaging:</strong> For optional evening reminder notifications.</li>
+      <li><strong>Apple StoreKit:</strong> For subscription management.</li>
+    </ul>
+    <p>These services process data under their own privacy policies. We do not share your journal content with any other services.</p>
+  </div>
+
+  <div class="section">
+    <h2>changes to this policy</h2>
+    <p>We may update this policy from time to time. If we make significant changes, we'll notify you through the app. The effective date at the top of this page reflects the most recent revision.</p>
+  </div>
+
+  <div class="contact-card">
+    <p>Questions about your privacy?</p>
+    <a href="mailto:support@borbole.com">support@borbole.com</a>
+  </div>
+
+  <div class="footer">
+    <p>&copy; 2026 Borbole Companies &middot; <a href="support.html">Support</a></p>
+  </div>
+
+</div>
+</body>
+</html>
